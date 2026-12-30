@@ -1,2 +1,19 @@
-# u3d-creator-repo-seed
-Starting point for creator repositories published with Unreality3D.
+# Xrinlxd
+
+**Unity 6 WebGL Experience by Spacedolphin**
+
+🎮 **[Play Experience](https://unreality3d.com/spacedolphin/xrinlxd/)**
+
+---
+
+Created using the [Unreality3D Platform](https://unreality3d.com).
+
+- **Creator**: Spacedolphin
+- **Built with**: Unity 6+ WebGL
+
+### Updating Content
+Republish from Unity > U3D > Creator Dashboard > Publish tab. Changes appear at your professional URL automatically.
+
+---
+
+**Powered by [Unreality3D](https://unreality3d.com)**
