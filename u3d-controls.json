@@ -1,8 +1,8 @@
 {
   "v": 1,
   "show": true,
-  "title": "",
-  "message": "",
+  "title": "XR in LXD",
+  "message": "Meeting space for eXtended Reality in Learning eXperience Design group, XR in LXD",
   "desktop": [
     [
       "WASD",
@@ -19,12 +19,24 @@
     [
       "X",
       "Remove or Exit"
+    ],
+    [
+      "Space",
+      "Jump"
+    ],
+    [
+      "Shift",
+      "Sprint"
     ]
   ],
   "touch": [
     [
       "Drag left side",
       "Move"
+    ],
+    [
+      "Press left side, wait, then drag",
+      "Sprint"
     ],
     [
       "Drag right side",
@@ -37,6 +49,10 @@
     [
       "Settings, then Remove / Exit",
       "Remove or Exit"
+    ],
+    [
+      "Double-tap bottom middle",
+      "Jump"
     ]
   ],
   "vr": [
@@ -55,6 +71,14 @@
     [
       "X button",
       "Remove or Exit"
+    ],
+    [
+      "A button",
+      "Jump"
+    ],
+    [
+      "Left trigger",
+      "Sprint"
     ]
   ]
 }
